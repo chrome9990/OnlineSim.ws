@@ -20,7 +20,7 @@ from telebot import types
 # ─────────────────────────────────────────
 #  CONFIG
 # ─────────────────────────────────────────
-BOT_TOKEN  = "8795431157:AAGDVq_sSSQ4MBj8CYFj-Am3nK7f_bgt_I8"   # ← আপনার Bot Token
+BOT_TOKEN  = "8795431157:A"   # ← আপনার Bot Token
 ADMIN_IDS  = [8291158922]             # ← আপনার Telegram User ID
 
 # ─────────────────────────────────────────
