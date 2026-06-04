@@ -11,9 +11,9 @@ import telebot
 import phonenumbers
 import countryflag
 
-from src import utils
-from src.utils import User
-from src.vneng import VNEngine
+import utils
+from utils import User
+from vneng import VNEngine
 
 # ── Bot Token ──────────────────────────────────────────────────
 bot: ClassVar[Any] = telebot.TeleBot(
